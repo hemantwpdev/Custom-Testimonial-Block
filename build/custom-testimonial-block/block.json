@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/custom-testimonial-block",
+  "version": "0.1.0",
+  "title": "Custom Testimonial Block",
+  "category": "widgets",
+  "icon": "editor-quote",
+  "description": "Add client testimonials with rating, image/logo.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "count": {
+      "type": "number",
+      "default": 3
+    },
+    "show_avatar": {
+      "type": "boolean",
+      "default": true
+    },
+    "attach_client_website_url": {
+      "type": "boolean",
+      "default": true
+    },
+    "category": {
+      "type": "string",
+      "default": ""
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplay_speed": {
+      "type": "number",
+      "default": 5000
+    }
+  },
+  "textdomain": "custom-testimonial-block",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}
