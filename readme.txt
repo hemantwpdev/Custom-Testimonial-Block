@@ -10,7 +10,7 @@ Example block scaffolded with Create Block tool.
 
 == Description ==
 
-Custom Testimonial Block allows you to easily manage and display client testimonials in a beautiful carousel. Features include:
+Custom Testimonial Block built for interview/demo purposes, allows you to easily manage and display client testimonials in a beautiful carousel. Features include:
 
 Custom post type for Testimonials.
 Custom meta box for rating (1–5 stars) and optional client URL.
@@ -32,6 +32,10 @@ Shortcode Attributes:
 - category: (string) – Filter testimonials by category slug. Default: `''`.
 - autoplay: (true/false) – Enable carousel autoplay. Default: `true`.
 - autoplay_speed: (int) – Autoplay interval in milliseconds. Default: `3000`.
+
+== Here’s a short video to help you understand better: ==
+
+Video URL: https://www.loom.com/share/bf400c07717846dd88a0c7dc8b246b10?sid=a840f547-72cf-4919-862b-4d5f2622ea79
 
 
 == Installation ==

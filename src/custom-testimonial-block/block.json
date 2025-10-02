@@ -9,7 +9,14 @@
 	"description": "Add client testimonials with rating, image/logo.",
 	"example": {},
 	"supports": {
-		"html": false
+		"html": false,
+		"color": {
+			"text": false
+		},
+		"spacing": {
+	        "margin": true,
+	        "padding": true
+	    }
 	},
 	"attributes": {
 	   "count": { "type": "number", "default": 3 },

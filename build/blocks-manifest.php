@@ -14,7 +14,14 @@ return array(
 			
 		),
 		'supports' => array(
-			'html' => false
+			'html' => false,
+			'color' => array(
+				'text' => false
+			),
+			'spacing' => array(
+				'margin' => true,
+				'padding' => true
+			)
 		),
 		'attributes' => array(
 			'count' => array(
