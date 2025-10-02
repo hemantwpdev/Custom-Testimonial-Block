@@ -37,6 +37,10 @@ Shortcode Attributes:
 
 Video URL: https://www.loom.com/share/bf400c07717846dd88a0c7dc8b246b10?sid=a840f547-72cf-4919-862b-4d5f2622ea79
 
+== Internationalization: ==
+
+- Fully translation-ready using WordPress internationalization functions.
+- Includes translation files for Afrikaans (af) language.
 
 == Installation ==
 
