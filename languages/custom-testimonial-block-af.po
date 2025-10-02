@@ -1,0 +1,376 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Testimonial Block\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-02 10:22+0000\n"
+"PO-Revision-Date: 2025-10-02 10:49+0000\n"
+"Last-Translator: \n"
+"Language-Team: Afrikaans\n"
+"Language: af\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.3; php-8.2.12\n"
+"X-Domain: custom-testimonial-block"
+
+#: includes/functions.php:53
+msgid "Testimonial Details"
+msgstr "Getuigskrifbesonderhede"
+
+#: includes/functions.php:87
+msgid "Rating (1-5)"
+msgstr "Gradering (1-5)"
+
+#: includes/functions.php:96
+msgid "Client website (optional)"
+msgstr "Kliëntwebwerf (opsioneel)"
+
+#: includes/functions.php:227 build/custom-testimonial-block/render.php:26
+#: src/custom-testimonial-block/render.php:26
+msgid "No testimonials found."
+msgstr "Geen getuigskrifte gevind nie."
+
+#: includes/post-types/ctb_testimonial.php:18
+#: includes/post-types/ctb_testimonial.php:42
+msgid "Testimonials"
+msgstr "Getuigskrifte"
+
+#: includes/post-types/ctb_testimonial.php:19
+msgid "Testimonial"
+msgstr "Getuigskrif"
+
+#: includes/post-types/ctb_testimonial.php:20
+msgid "All Testimonials"
+msgstr "Alle getuigskrifte"
+
+#: includes/post-types/ctb_testimonial.php:21
+msgid "Testimonial Archives"
+msgstr "Getuigskrifargief"
+
+#: includes/post-types/ctb_testimonial.php:22
+msgid "Testimonial Attributes"
+msgstr "Getuigskrifkenmerke"
+
+#: includes/post-types/ctb_testimonial.php:23
+msgid "Insert into Testimonial"
+msgstr "Voeg in Getuigskrif in"
+
+#: includes/post-types/ctb_testimonial.php:24
+msgid "Uploaded to this Testimonial"
+msgstr "Opgelaai na hierdie getuigskrif"
+
+#: includes/post-types/ctb_testimonial.php:25
+msgctxt "ctb_testimonial"
+msgid "Client profile image"
+msgstr "Kliëntprofielbeeld"
+
+#: includes/post-types/ctb_testimonial.php:26
+msgctxt "ctb_testimonial"
+msgid "Upload client profile image"
+msgstr "Laai kliëntprofielbeeld op"
+
+#: includes/post-types/ctb_testimonial.php:27
+msgctxt "ctb_testimonial"
+msgid "Remove client profile"
+msgstr "Verwyder kliëntprofiel"
+
+#: includes/post-types/ctb_testimonial.php:28
+msgctxt "ctb_testimonial"
+msgid "Use as client profile"
+msgstr "Gebruik as kliëntprofiel"
+
+#: includes/post-types/ctb_testimonial.php:29
+msgid "Filter Testimonials list"
+msgstr "Filter getuigskriftelys"
+
+#: includes/post-types/ctb_testimonial.php:30
+msgid "Testimonials list navigation"
+msgstr "Navigasie van getuigskriftelys"
+
+#: includes/post-types/ctb_testimonial.php:31
+msgid "Testimonials list"
+msgstr "Getuigskriftelys"
+
+#: includes/post-types/ctb_testimonial.php:32
+msgid "New Testimonial"
+msgstr "Nuwe Getuigskrif"
+
+#: includes/post-types/ctb_testimonial.php:33
+msgid "Add New"
+msgstr "Voeg Nuwe By"
+
+#: includes/post-types/ctb_testimonial.php:34
+msgid "Add New Testimonial"
+msgstr "Voeg Nuwe Getuigskrif by"
+
+#: includes/post-types/ctb_testimonial.php:35
+msgid "Edit Testimonial"
+msgstr "Wysig getuigskrif"
+
+#: includes/post-types/ctb_testimonial.php:36
+msgid "View Testimonial"
+msgstr "Bekyk getuigskrif"
+
+#: includes/post-types/ctb_testimonial.php:37
+msgid "View Testimonials"
+msgstr "Bekyk getuigskrifte"
+
+#: includes/post-types/ctb_testimonial.php:38
+msgid "Search Testimonials"
+msgstr "Soek Getuigskrifte"
+
+#: includes/post-types/ctb_testimonial.php:39
+msgid "No Testimonials found"
+msgstr "Geen getuigskrifte gevind nie"
+
+#: includes/post-types/ctb_testimonial.php:40
+msgid "No Testimonials found in trash"
+msgstr "Geen getuigskrifte in die asblik gevind nie"
+
+#: includes/post-types/ctb_testimonial.php:41
+msgid "Parent Testimonial:"
+msgstr "Ouergetuigskrif:"
+
+#. %s: post permalink
+#: includes/post-types/ctb_testimonial.php:78
+#, php-format
+msgid ""
+"Testimonial updated. <a target=\"_blank\" href=\"%s\">View Testimonial</a>"
+msgstr ""
+
+#: includes/post-types/ctb_testimonial.php:79
+msgid "Custom field updated."
+msgstr "Aangepaste veld opgedateer."
+
+#: includes/post-types/ctb_testimonial.php:80
+msgid "Custom field deleted."
+msgstr "Aangepaste veld is uitgevee."
+
+#: includes/post-types/ctb_testimonial.php:81
+msgid "Testimonial updated."
+msgstr "Getuigskrif opgedateer."
+
+#. %s: date and time of the revision
+#: includes/post-types/ctb_testimonial.php:83
+#, php-format
+msgid "Testimonial restored to revision from %s"
+msgstr "Getuigskrif herstel na hersiening vanaf %s"
+
+#. %s: post permalink
+#: includes/post-types/ctb_testimonial.php:85
+#, php-format
+msgid "Testimonial published. <a href=\"%s\">View Testimonial</a>"
+msgstr ""
+
+#: includes/post-types/ctb_testimonial.php:86
+msgid "Testimonial saved."
+msgstr "Getuigskrif gestoor."
+
+#. %s: post permalink
+#: includes/post-types/ctb_testimonial.php:88
+#, php-format
+msgid ""
+"Testimonial submitted. <a target=\"_blank\" href=\"%s\">Preview "
+"Testimonial</a>"
+msgstr ""
+
+#. 1: Publish box date format, see https://secure.php.net/date 2: Post permalink
+#: includes/post-types/ctb_testimonial.php:90
+#, php-format
+msgid ""
+"Testimonial scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" "
+"href=\"%2$s\">Preview Testimonial</a>"
+msgstr ""
+
+#: includes/post-types/ctb_testimonial.php:90
+msgid "M j, Y @ G:i"
+msgstr ""
+
+#. %s: post permalink
+#: includes/post-types/ctb_testimonial.php:92
+#, php-format
+msgid ""
+"Testimonial draft updated. <a target=\"_blank\" href=\"%s\">Preview "
+"Testimonial</a>"
+msgstr ""
+
+#. %s: Number of Testimonials.
+#: includes/post-types/ctb_testimonial.php:113
+#, php-format
+msgid "%s Testimonial updated."
+msgid_plural "%s Testimonials updated."
+msgstr[0] "Getuigskrif opgedateer."
+msgstr[1] "Getuigskrifte opgedateer."
+
+#: includes/post-types/ctb_testimonial.php:114
+msgid "1 Testimonial not updated, somebody is editing it."
+msgstr "1 Getuigskrif nie opgedateer nie, iemand redigeer dit."
+
+#. %s: Number of Testimonials.
+#: includes/post-types/ctb_testimonial.php:116
+#, php-format
+msgid "%s Testimonial not updated, somebody is editing it."
+msgid_plural "%s Testimonials not updated, somebody is editing them."
+msgstr[0] ""
+"%s Getuigskrif nie opgedateer nie, iemand is besig om dit te redigeer."
+msgstr[1] "%s Getuigskrifte nie opgedateer nie, iemand redigeer hulle."
+
+#. %s: Number of Testimonials.
+#: includes/post-types/ctb_testimonial.php:118
+#, php-format
+msgid "%s Testimonial permanently deleted."
+msgid_plural "%s Testimonials permanently deleted."
+msgstr[0] "%s Getuigskrif permanent verwyder."
+msgstr[1] "%s Getuigskrifte permanent verwyder."
+
+#. %s: Number of Testimonials.
+#: includes/post-types/ctb_testimonial.php:120
+#, php-format
+msgid "%s Testimonial moved to the Trash."
+msgid_plural "%s Testimonials moved to the Trash."
+msgstr[0] "Getuigskrif na die asblik geskuif."
+msgstr[1] "Getuigskrifte is na die asblik geskuif."
+
+#. %s: Number of Testimonials.
+#: includes/post-types/ctb_testimonial.php:122
+#, php-format
+msgid "%s Testimonial restored from the Trash."
+msgid_plural "%s Testimonials restored from the Trash."
+msgstr[0] "%s Getuigskrif herstel uit die asblik."
+msgstr[1] "%s Getuigskrifte is uit die Asblik herstel."
+
+#: includes/taxonomies/ctb_testimonial_category.php:23
+#: includes/taxonomies/ctb_testimonial_category.php:40
+msgid "Categories"
+msgstr "Kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:24
+msgctxt "taxonomy general name"
+msgid "Categories"
+msgstr "Kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:25
+msgid "Search Categories"
+msgstr "Soekkategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:26
+msgid "Popular Categories"
+msgstr "Gewilde kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:27
+msgid "All Categories"
+msgstr "Alle kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:28
+msgid "Parent Categories"
+msgstr "Ouerkategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:29
+msgid "Parent Categories:"
+msgstr "Ouerkategorieë:"
+
+#: includes/taxonomies/ctb_testimonial_category.php:30
+msgid "Edit Categories"
+msgstr "Wysig kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:31
+msgid "Update Categories"
+msgstr "Opdateringskategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:32
+msgid "View Categories"
+msgstr "Bekyk kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:33
+msgid "Add New Categories"
+msgstr "Voeg Nuwe Kategorieë by"
+
+#: includes/taxonomies/ctb_testimonial_category.php:34
+msgid "New Categories"
+msgstr "Nuwe kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:35
+msgid "Separate Categories with commas"
+msgstr "Skei kategorieë met kommas"
+
+#: includes/taxonomies/ctb_testimonial_category.php:36
+msgid "Add or remove Categories"
+msgstr "Voeg kategorieë by of verwyder dit"
+
+#: includes/taxonomies/ctb_testimonial_category.php:37
+msgid "Choose from the most used Categories"
+msgstr "Kies uit die mees gebruikte kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:38
+msgid "No Categories found."
+msgstr "Geen kategorieë gevind nie."
+
+#: includes/taxonomies/ctb_testimonial_category.php:39
+msgid "No Categories"
+msgstr "Geen kategorieë nie"
+
+#: includes/taxonomies/ctb_testimonial_category.php:41
+msgid "Categories list navigation"
+msgstr "Kategorieëlys navigasie"
+
+#: includes/taxonomies/ctb_testimonial_category.php:42
+msgid "Categories list"
+msgstr "Kategorieëlys"
+
+#: includes/taxonomies/ctb_testimonial_category.php:43
+msgctxt "ctb_testimonial_category"
+msgid "Most Used"
+msgstr "Mees Gebruikte"
+
+#: includes/taxonomies/ctb_testimonial_category.php:44
+msgid "&larr; Back to Categories"
+msgstr "Terug na kategorieë"
+
+#: includes/taxonomies/ctb_testimonial_category.php:65
+msgid "Categories added."
+msgstr "Kategorieë bygevoeg."
+
+#: includes/taxonomies/ctb_testimonial_category.php:66
+#: includes/taxonomies/ctb_testimonial_category.php:70
+msgid "Categories deleted."
+msgstr "Kategorieë is uitgevee."
+
+#: includes/taxonomies/ctb_testimonial_category.php:67
+msgid "Categories updated."
+msgstr "Kategorieë opgedateer."
+
+#: includes/taxonomies/ctb_testimonial_category.php:68
+msgid "Categories not added."
+msgstr "Kategorieë nie bygevoeg nie."
+
+#: includes/taxonomies/ctb_testimonial_category.php:69
+msgid "Categories not updated."
+msgstr "Kategorieë nie opgedateer nie."
+
+#: build/custom-testimonial-block/block.json:1
+#: src/custom-testimonial-block/block.json:1
+msgctxt "block title"
+msgid "Custom Testimonial Block"
+msgstr "Pasgemaakte getuigskrifblok"
+
+#: build/custom-testimonial-block/block.json:1
+#: src/custom-testimonial-block/block.json:1
+msgctxt "block description"
+msgid "Add client testimonials with rating, image/logo."
+msgstr "Voeg kliëntgetuigskrifte met gradering, beeld/logo by."
+
+#. Name of the plugin
+msgid "Custom Testimonial Block"
+msgstr "Pasgemaakte getuigskrifblok"
+
+#. Description of the plugin
+msgid ""
+"Add client testimonials with rating, image/logo and display via shortcode, "
+"\t\t\t\t\t\t or block. Includes carousel rotation, filtering."
+msgstr ""
+
+#. Author of the plugin
+msgid "The WordPress Contributors"
+msgstr "Die WordPress Bydraers"
